@@ -5,13 +5,9 @@
 <br/>
 
 Estudiante de desarrollo de software apasionada por construir proyectos, aprender nuevas tecnologías y entender cómo funciona el software por dentro.
-Actualmente enfocada en **backend, APIs, bases de datos, DevOps y arquitectura de software**.
+Actualmente enfocada en **backend, APIs, bases de datos, DevOps y Cloud**.
 
 <br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-mariaarias092-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariaarias092)
-
-</div>
 
 <br/>
 
@@ -54,14 +50,6 @@ Actualmente enfocada en **backend, APIs, bases de datos, DevOps y arquitectura d
 </div>
 
 <br/>
-
-## 📌 Featured Project
-
-<div align="center">
-
-**TechPulse** — Recopila noticias de tecnología, procesa la información y envía notificaciones diarias personalizadas a los usuarios.
-
-</div>
 
 <br/>
 
