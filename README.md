@@ -5,7 +5,7 @@
 <br/>
 
 Estudiante de desarrollo de software apasionada por construir proyectos, aprender nuevas tecnologías y entender cómo funciona el software por dentro.
-Actualmente enfocada en **backend, APIs, bases de datos, DevOps y Cloud**.
+Actualmente enfocada en **backend, APIs, bases de datos y DevOps**.
 
 <br/>
 
@@ -58,25 +58,8 @@ Actualmente enfocada en **backend, APIs, bases de datos, DevOps y Cloud**.
 <div align="center">
 
 `Backend Development` `APIs` `Databases` `DevOps`
-`Software Architecture` `Distributed Systems` `Automation` `Artificial Intelligence`
+`Software Architecture` `Distributed Systems` `Artificial Intelligence`
 
 </div>
 
 <br/>
-
-
-</div>
-
-<br/>
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mariaarias092)
-
-[![Email](https://img.shields.io/badge/Email-mfariasa04%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mfariasa04@gmail.com)
-
-<br/><br/>
-
-</div>
