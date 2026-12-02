@@ -4,8 +4,8 @@
 
 <br/>
 
-Estudiante de desarrollo de software apasionada por construir proyectos, aprender nuevas tecnologías y entender cómo funciona el software por dentro.
-Actualmente enfocada en **backend, APIs, bases de datos y DevOps**.
+Estudiante de desarrollo de software apasionada por aprender nuevas tecnologías y entender cómo funciona el software por dentro.
+Actualmente enfocada en **desarrollo Full Stack.**.
 
 <br/>
 
